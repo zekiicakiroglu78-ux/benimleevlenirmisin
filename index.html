@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>SİSUM ❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial";
+        background: #ffe6eb;
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    h1 {
+        margin-top: 60px;
+        font-size: 48px;
+        color:#d81b60;
+        animation: fadeIn 2s ease-in-out;
+    }
+
+    p {
+        font-size: 22px;
+        color: #333;
+        animation: fadeIn2 3s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+        from {opacity: 0; transform: translateY(-20px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    @keyframes fadeIn2 {
+        from {opacity: 0;}
+        to {opacity: 1;}
+    }
+
+    /* Kalp Animasyonu */
+    .heart {
+        position: fixed;
+        bottom: -10px;
+        left: 50%;
+        font-size: 24px;
+        color: #ff1a4d;
+        animation: floatUp 4s linear infinite;
+    }
+
+    @keyframes floatUp {
+        0% { transform: translateX(0) translateY(0); opacity: 1; }
+        100% { transform: translateX(-50px) translateY(-800px); opacity: 0; }
+    }
+
+    /* Fotoğraf alanları */
+    .photo-container {
+        margin-top: 40px;
+    }
+
+    .photo {
+        width: 200px;
+        height: 200px;
+        border-radius: 20px;
+        object-fit: cover;
+        margin: 15px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        animation: fadeIn2 2.5s ease-in-out;
+    }
+
+</style>
+</head>
+<body>
+
+<h1>Seni Çok Seviyorum Sisu'mm ❤️</h1>
+<p>Seni düşündüğüm her an yüzümde bir gülümseme oluyor...</p>
+
+<div class="photo-container">
+    <!-- Fotoğrafları buraya koyabilirsin (telefon linki, Instagram linki, local dosya yok) -->
+    <a href="https://ibb.co/vxJRdVWm"><img src="https://i.ibb.co/wNKjQBqC/Whats-App-mage-2025-11-17-at-19-54-12.jpg" alt="Whats-App-mage-2025-11-17-at-19-54-12" border="0"  width="250" height="400"></a>
+    <a href="https://ibb.co/DgD9RPxx"><img src="https://i.ibb.co/dJ0P5sdd/Whats-App-ma2.jpg" alt="Whats-App-ma2" border="0" width="250" height="400"></a>
+    <a href="https://ibb.co/NngZXy9k"><img src="https://i.ibb.co/h1xDkmBn/Whats-App-mage-20211.jpg" alt="Whats-App-mage-20211" border="0" width="270" height="400"></a>
+</div>
+
+<!-- Sonsuz kalp animasyonu oluşturur -->
+<script>
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤️";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (3 + Math.random() * 3) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+
+
+
+setInterval(createHeart, 300);
+</script>
+<h2 style="margin-top:40px; font-size:36px; color:#d81b60;">Benimle evlenir misin? ❤️</h2>
+
+<div id="buttons" style="margin-top:20px;">
+    <button id="yesBtn" style="
+        padding: 15px 30px;
+        font-size: 24px;
+        background-color:#ff4d6d;
+        color:white;
+        border:none;
+        border-radius:15px;
+        cursor:pointer;
+        transition:0.3s;
+    ">Evet ❤️</button>
+
+    <button id="noBtn" style="
+        padding: 15px 30px;
+        font-size: 24px;
+        background-color:#555;
+        color:white;
+        border:none;
+        border-radius:15px;
+        cursor:pointer;
+        margin-left:20px;
+    ">Hayır 💔</button>
+</div>
+
+<script>
+let yesSize = 24;
+
+document.getElementById("noBtn").onclick = function() {
+    yesSize += 12; // her tıklamada Evet büyür
+    document.getElementById("yesBtn").style.fontSize = yesSize + "px";
+    document.getElementById("yesBtn").style.padding = (yesSize/2) + "px " + (yesSize) + "px";
+};
+
+document.getElementById("yesBtn").onclick = function() {
+    alert("Biliyordum! ❤️💍");
+};
+</script>
+
+</body>
+</html>
